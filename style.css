@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@1,300&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+.main_box{
+    position: relative;
+    background: url(https://img.freepik.com/premium-photo/modern-wave-effect-3d-colorful-background_35761-310.jpg?semt=ais_hybrid&w=740&q=80) center no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width:100%;
+}
+.slidebar-menu{
+    position: fixed;
+    height: 100vh;
+    width: 280px;
+    background: rgba(255,255,255,0.1);
+    box-shadow: 0 0 6px rgba(255, 255,255,0.5);
+}
+.logo{
+    position: absolute;
+}
